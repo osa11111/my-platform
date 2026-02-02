@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: nasaih-diniya-web
+    env: node
+    plan: free
+    buildCommand: pnpm install && pnpm build
+    startCommand: node dist/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_HOST
+        from: secret
+      - key: DB_USER
+        from: secret
+      - key: DB_PASSWORD
+        from: secret
+      - key: DB_NAME
+        from: secret
+      - key: DB_PORT
+        from: secret
+      - key: JWT_SECRET
+        from: secret
+    root: .
+    autoDeploy: true
+    branch: main
