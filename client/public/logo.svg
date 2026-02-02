@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0ea5a4"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="32" fill="#fff"/>
+  <!-- simple book icon -->
+  <g transform="translate(40,36)" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 28c0-11 9-20 20-20h96v88H28C17 96 8 87 8 76z" opacity="0.15" fill="#000"/>
+    <path d="M24 16h96v88H24z" fill="none"/>
+    <path d="M24 16c0 0-12 4-16 12v56c4 8 16 12 16 12"/>
+  </g>
+  <!-- Arabic text -->
+  <text x="50%" y="82%" font-family="Segoe UI, Noto Kufi Arabic, Arial" font-size="22" fill="#0f172a" text-anchor="middle">نصائح الدينية</text>
+</svg>

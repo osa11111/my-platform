@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769671791887,
+      "tag": "0000_amusing_toad_men",
+      "breakpoints": true
+    }
+  ]
+}
