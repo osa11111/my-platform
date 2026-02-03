@@ -15,7 +15,7 @@ import {
 import { users, surahs, ayahs, hadiths, readingProgress, savedAyahs, userStatistics } from "../drizzle/schema";
 import { TRPCError } from "@trpc/server";
 import { eq, sql } from "drizzle-orm";
-import bcrypt from "bcrypt";
+import bcrypt from "bcryptjs";
 import mysql from "mysql2/promise";
 
 // create a simple pool for raw queries (used for hadith endpoints to avoid Drizzle schema mismatches)
